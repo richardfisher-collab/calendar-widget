@@ -28,7 +28,7 @@ const App: React.FC = () => {
         <div className="absolute top-0 right-0 w-64 h-64 bg-white/5 rounded-full -mr-20 -mt-20 blur-3xl"></div>
         <div className="absolute bottom-0 left-0 w-96 h-96 bg-[#FFCC00]/10 rounded-full -ml-40 -mb-40 blur-3xl"></div>
 
-        <div className="max-w-full mx-auto px-6 py-12 md:py-20 relative z-10">
+        <div className="max-w-7xl mx-auto px-6 py-12 md:py-20 relative z-10">
           <div className="flex flex-col items-center md:items-start text-center md:text-left">
             <div className="flex items-center gap-4 mb-6">
 
@@ -48,7 +48,7 @@ const App: React.FC = () => {
 
       {/* Control Bar */}
       <nav className="sticky top-0 z-50 bg-white shadow-sm border-b border-gray-200">
-        <div className="max-w-full mx-auto px-6 h-20 flex flex-col md:flex-row items-center justify-between gap-4 py-2 md:py-0">
+        <div className="max-w-7xl mx-auto px-6 h-20 flex flex-col md:flex-row items-center justify-between gap-4 py-2 md:py-0">
           <div className="flex items-center gap-2 overflow-x-auto w-full md:w-auto no-scrollbar">
             {(['All', 'Home', 'Away', 'Tourney'] as ScheduleFilter[]).map((filter) => (
               <button
@@ -79,7 +79,7 @@ const App: React.FC = () => {
       </nav>
 
       {/* Main Grid */}
-      <main className="max-w-full mx-auto px-6 py-12 w-full">
+      <main className="max-w-7xl mx-auto px-6 py-12 w-full">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
           {filteredSchedule.map((match) => (
             <MatchCard key={match.id} match={match} />

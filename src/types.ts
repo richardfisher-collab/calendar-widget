@@ -7,6 +7,7 @@ export interface MatchEvent {
   locationType: 'HOME' | 'AWAY';
   times: string;
   isTourney?: boolean;
+  ticketLink?: string;
 }
 
 export type ScheduleFilter = 'All' | 'Home' | 'Away' | 'Tourney';
